@@ -1,0 +1,31 @@
+Privacy Policy for Snake Arena future-X
+
+Snake Arena future-X respects your privacy.
+
+This game currently does not collect personal information from users.
+
+The game may save local gameplay data on your device, including:
+- Best score
+- Coins
+- Power upgrades
+- Game settings
+- Tutorial progress
+- Uploaded images
+
+This data is stored locally on your device and is not shared with third parties.
+
+Future versions of the game may include:
+- Rewarded advertisements
+- Analytics services
+- Online leaderboards
+
+If such features are added, this privacy policy may be updated accordingly.
+
+If you have any questions, contact:
+behumanallthetime@gmail.com
+
+Developer:
+Snake Arena future-X
+
+Last Updated:
+May 2026
